@@ -5,8 +5,8 @@
   "sourceUrl": "https://trace.epost.go.kr/xtts/servlet/kpl.tts.common.svl.SttSVL?POST_CODE=EB872529602CN&target_command=kpl.tts.tt.epost.cmd.RetrieveEmsTraceEngCmd",
   "stage": "delivered",
   "state": "delivered",
-  "sync": "error",
-  "checkedAt": "2026-12-20T16:13:25.498Z",
+  "sync": "ok",
+  "checkedAt": "2026-12-20T23:41:32.279Z",
   "updatedAt": "2026-11-27T11:58:00+09:00",
   "events": [
     {
@@ -164,6 +164,5 @@
       "city": null
     }
   ],
-  "location": null,
-  "attemptedAt": "2026-12-20T20:11:56.954Z"
+  "location": null
 }
